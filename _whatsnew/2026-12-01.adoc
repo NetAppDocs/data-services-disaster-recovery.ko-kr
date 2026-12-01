@@ -1,0 +1,14 @@
+= NetApp Console 로컬 지원
+:allow-uri-read: 
+
+
+
+
+[[netapp-console-local-support]]
+=== NetApp Console 로컬 지원
+
+이제 NetApp Console 로컬에서 NetApp Disaster Recovery가 지원됩니다. NetApp Console 로컬은 자체 인프라에서 실행되므로 배포, 연결 및 일상적인 운영을 팀에서 직접 관리할 수 있습니다.
+
+NetApp Console local을 사용하면 Console 에이전트를 배포할 필요 없이 온프레미스에서 온프레미스로의 재해 복구를 실행할 수 있습니다.
+
+NetApp Console 로컬을 시작하려면 link:https://docs.netapp.com/us-en/console-local/task-install-agent-on-prem-ova.html["NetApp Console 로컬 설치"^]을(를) 참조하십시오. 재해 복구 관련 특정 요구 사항은 link:https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-intro.html["재해 복구에 대해 알아보세요"^]을(를) 참조하십시오.

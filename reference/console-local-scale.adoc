@@ -1,0 +1,33 @@
+---
+sidebar: sidebar 
+permalink: reference/console-local-scale 
+keywords: disaster recovery, console local, netapp console local, on-premises, scale 
+summary: NetApp Disaster Recovery 에서 여러 콘솔 에이전트를 사용하기 위한 요구 사항에 대해 알아보세요. 
+---
+= NetApp Console 로컬용 NetApp Disaster Recovery의 복구 성능에 대해 알아보십시오.
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+
+
+[[vmware-performance]]
+== VMware 성능
+
+| 규모 | 테넌트 실행 작업 용량 | 플랜당 VM 수 | - | - | - | | 소형 | 20 | 100 | 중형 | 30 | 125 | 대형 | 50 | 200
+
+
+
+[[kubernetes]]
+== Kubernetes
+
+| 규모 | 테넌트 실행 작업 용량 | 요금제당 앱 수 | - | - | - | | 소형 | 20 | 6 | 중형 | 30 | 6 | 대형 | 50 | 6
+
+
+
+[[other-notes]]
+== 기타 참고 사항
+
+백업 간격: 최소 30분. 규정 준수 간격: 최소 30분. 검색 간격: 30분이면 충분합니다. 데이터스토어당 VM: 20~30개, VmWare의 경우 최대 4개의 RG, Kubernetes의 경우 6개의 RG/앱

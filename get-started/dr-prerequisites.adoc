@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: get-started/dr-prerequisites.html 
-keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect 
+keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect, netapp console local 
 summary: NetApp Disaster Recovery를 사용하기 전에 환경이 ONTAP 스토리지, VMware vCenter 클러스터 또는 Kubernetes 클러스터 및 NetApp Console 요구 사항을 충족하는지 확인하십시오. 
 ---
 = NetApp Disaster Recovery 필수 구성 요소
@@ -13,6 +13,8 @@ summary: NetApp Disaster Recovery를 사용하기 전에 환경이 ONTAP 스토�
 
 [role="lead"]
 워크로드가 복제 및 복구를 위한 준비를 갖추도록 설정하기 전에 스토리지, vCenter 또는 Kubernetes 클러스터 및 콘솔의 필수 요건을 검증하십시오.
+
+참고로 NetApp Console 로컬의 경우 온프레미스 간 복구만 지원됩니다.
 
 
 
@@ -155,6 +157,9 @@ TIP: Amazon Elastic VMware Service(EVS)에서 재해 복구를 사용하려면 l
 
 [[create-the-netapp-console-agent]]
 === NetApp Console 에이전트 만들기
+
+
+IMPORTANT: NetApp Console 로컬의 경우 Console 에이전트가 필요하지 않습니다.
 
 콘솔 에이전트는 콘솔이 ONTAP 스토리지 및 VMware vCenter 클러스터 또는 Kubernetes 클러스터와 통신할 수 있도록 하는 소프트웨어 구성 요소입니다. 재해 복구가 제대로 작동하려면 콘솔 에이전트가 필수적입니다. 에이전트는 사용자의 프라이빗 네트워크(온프레미스 데이터 센터 또는 클라우드 VPC)에 상주하며 ONTAP 스토리지 인스턴스 및 기타 서버 및 애플리케이션 구성 요소와 통신합니다. 재해 복구의 경우, 이는 관리형 vCenter 클러스터 또는 Kubernetes 클러스터에 대한 액세스를 의미합니다.
 

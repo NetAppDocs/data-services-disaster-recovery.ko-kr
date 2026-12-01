@@ -12,7 +12,7 @@ summary: NetApp Disaster Recovery 사용하면 무료 평가판, 사용량에 �
 
 
 [role="lead"]
-NetApp Disaster Recovery는 무료 평가판, 종량제 구독, BYOL(고객 소유 라이선스) 등 다양한 라이선스 옵션을 제공합니다. 재해 복구를 구성하기 전에 서비스가 조직의 요구 사항을 충족하는지 확인하기 위해 라이센스 모델을 확인하십시오.
+NetApp Disaster Recovery는 무료 평가판, 종량제 구독, BYOL(사용자 라이선스 사용) 등 다양한 라이선스 옵션을 제공합니다. 특히 BYOL 라이선스가 필요한 NetApp Console 로컬을 사용하는 경우, 재해 복구를 구성하기 전에 라이센스 모델을 확인하여 서비스가 조직의 요구 사항을 충족하는지 확인하십시오.
 
 *필요한 NetApp Console 역할* 이 작업을 수행하려면 Super admin, Disaster recovery admin 또는 Disaster recovery application admin 역할이 필요합니다. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["NetApp Disaster Recovery 의 사용자 역할 및 권한에 대해 알아보세요."^]. link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["모든 서비스에 대한 NetApp Console 액세스 역할에 대해 알아보세요."^].
 
@@ -21,19 +21,40 @@ NetApp Disaster Recovery는 무료 평가판, 종량제 구독, BYOL(고객 소�
 [[licensing-options]]
 == 라이선스 옵션
 
-다음과 같은 라이선스 옵션을 사용할 수 있습니다.
+Disaster Recovery는 <<_30_day_free_trial>>을 제공합니다. 체험 기간이 만료된 후 NetApp Console 또는 NetApp Console 로컬에서 Disaster Recovery를 계속 사용하려면 라이선스를 구매해야 합니다. 다음 라이선스 옵션을 사용할 수 있습니다.
 
-* 30일 무료 체험판에 등록하세요.
-* Amazon Web Services(AWS) Marketplace 또는 Microsoft Azure Marketplace에서 사용량에 따라 지불하는(PAYGO) 구독을 구매하세요.
-* BYOL(Bring Your Own License)은 NetApp 영업 담당자로부터 받는 NetApp 라이선스 파일(NLF)입니다. NetApp Console 에서 라이선스 일련 번호를 사용하여 BYOL을 활성화할 수 있습니다.
+[cols="20,60,20"]
+|===
+| 라이센스 유형 | 설명 | 적용 가능성 
+
+
+| link:#purchase-a-byol-license-through-netapp["*사용자 라이센스 사용(BYOL)*"] | NetApp 영업 담당자로부터 NetApp 라이선스 파일(NLF)을 받으십시오. 라이선스 일련 번호를 사용하여 NetApp Console 또는 NetApp Console 로컬에서 BYOL을 활성화할 수 있습니다.  a| 
+* NetApp Console
+* NetApp Console 로컬
 
 
 
-NOTE: 재해 복구 비용은 복제 계획이 있는 VM 또는 Kubernetes 리소스가 하나 이상 있는 경우 소스 사이트의 사용 용량을 기준으로 산정됩니다. 장애 조치된 데이터 저장소의 용량은 허용 용량에 포함되지 않습니다. BYOL의 경우, 데이터가 허용된 용량을 초과하면 추가 용량 라이선스를 취득하거나 NetApp Console에서 라이선스를 업그레이드할 때까지 서비스 내 작업이 제한됩니다.
 
+| link:#purchase-a-marketplace-license["*종량제(PAYGO)*"] | 하이퍼스케일러 마켓플레이스(예: AWS Marketplace)에서 라이선스를 구매하십시오.  a| 
+* NetApp Console 전용
+
+
+|===
 link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licenses-subscriptions.html["구독에 대해 자세히 알아보세요"^].
 
-무료 체험 기간이 종료되거나 라이선스가 만료된 후에도 서비스에서 다음 작업을 수행할 수 있습니다.
+
+
+[[how-charges-are-calculated]]
+== 요금 계산 방법
+
+재해 복구 비용은 복제 계획이 있는 VM 또는 Kubernetes 리소스가 하나 이상 있는 경우 소스 사이트의 사용 용량을 기준으로 산정됩니다. 장애 조치된 데이터 저장소의 용량은 허용 용량에 포함되지 않습니다. BYOL의 경우, 데이터가 허용된 용량을 초과하면 추가 용량 라이선스를 취득하거나 NetApp Console에서 라이선스를 업그레이드할 때까지 서비스 내 작업이 제한됩니다.
+
+
+
+[[service-availability-after-license-expiration]]
+== 라이선스 만료 후 서비스 이용 가능 여부
+
+라이선스가 만료되거나 무료 평가판이 만료되면 재해 복구에 대한 액세스가 제한됩니다. 다음 작업만 지원됩니다:
 
 * 작업 부하나 복제 계획 등의 리소스를 확인합니다.
 * 작업 부하나 복제 계획 등의 리소스를 삭제합니다.
@@ -42,44 +63,84 @@ link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licens
 
 
 
-[[try-it-out-using-a-30-day-free-trial]]
-== 30일 무료 체험판을 이용해 보세요
+[[30-day-free-trial]]
+== 30일 무료 체험
 
-30일 무료 체험판을 사용하여 재해 복구 기능을 사용해 볼 수 있습니다.
+Disaster Recovery를 30일 무료 체험으로 사용해 보실 수 있습니다.
 
 
 NOTE: 시험 기간 동안에는 수용 인원 제한이 적용되지 않습니다.
 
-평가판 사용 후 계속 사용하려면 BYOL 라이선스 또는 PAYGO AWS 구독을 구매해야 합니다.  언제든지 라이선스를 받을 수 있으며, 체험 기간이 종료될 때까지 요금이 청구되지 않습니다.
+체험 기간 종료 후에도 계속 사용하려면 BYOL 라이선스 또는 PAYGO 구독을 구매해야 합니다. 라이선스는 언제든지 구매할 수 있으며, 체험 기간이 종료될 때까지는 요금이 부과되지 않습니다.
 
 체험판 기간 동안에는 모든 기능을 사용할 수 있습니다.
 
-.단계
-. 에 로그인하세요 https://console.netapp.com/["NetApp Console"^] .
-. NetApp Console 왼쪽 탐색에서 *보호* > *재해 복구*를 선택합니다.
+.무료 체험판을 활성화하세요
+. NetApp Console의 경우,  https://console.netapp.com/["NetApp Console"^]에 로그인하십시오. NetApp Console 로컬의 경우, NetApp Console 로컬 인스턴스에 로그인하십시오.
+. 왼쪽 탐색 메뉴에서 *보호* > *재해 복구*를 선택하십시오.
 +
 이 서비스에 처음 로그인하는 경우 랜딩 페이지가 나타납니다.
 
 +
 image:draas-landing6-free-trial.png["재해 복구 랜딩 페이지 스크린샷"]
 
-. 다른 서비스에 대한 콘솔 에이전트를 아직 추가하지 않았다면 하나 추가하세요.
-+
-콘솔 에이전트를 추가하려면 다음을 참조하세요. https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["콘솔 에이전트에 대해 알아보세요"^] .
-
-. 에이전트를 설정한 후 재해 복구 랜딩 페이지에서 에이전트 추가 버튼이 무료 평가판 시작 버튼으로 변경됩니다. *무료 평가판 시작*을 선택하십시오.
+. NetApp Console 로컬의 경우 Console 에이전트가 필요하지 않으므로 다음 단계로 건너뛰십시오. NetApp Console의 경우 Console 에이전트를 추가해야 합니다. 방법을 알아보려면  https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["콘솔 에이전트에 대해 알아보세요"^]를 참조하십시오.
+. *무료 평가판 시작*을 선택하십시오.
 . 먼저 운영 사이트와 재해 복구 사이트를 추가하세요.
 +
 자세한 내용은 link:../use/sites-add.html["사이트 추가"]을 참조하십시오.
 
 
 
+체험 기간은 30일 후 자동으로 만료되지만, 원할 경우 조기에 종료할 수 있습니다. 자세한 방법은 안내를 펼쳐보세요.
+
+.체험판 종료
+[#end-the-free-trial%collapsible]
+====
+. 재해 복구에서 *무료 체험 - 세부 정보 보기*를 선택합니다.
+. 드롭다운 세부정보에서 *무료 체험 종료*를 선택하세요.
++
+image:draas-trial-end3.png["무료 체험 종료 페이지"]
+
+. 모든 데이터를 삭제하려면 *무료 체험 종료 후 즉시 데이터 삭제*를 선택하세요.
++
+이렇게 하면 모든 스케줄, 복제 계획, 리소스 그룹, vCenters, Kubernetes 클러스터 및 사이트가 삭제됩니다. 감사 데이터, 작업 로그 및 작업 기록은 제품 지원 종료 시까지 보존됩니다.
+
++
+
+NOTE: 라이선스나 구독을 구매하지 않고 데이터 삭제를 요청하지 않은 채 무료 평가판을 종료하면, Disaster Recovery는 무료 평가판 종료 60일 후에 모든 데이터를 삭제합니다.
+
+. 텍스트 상자에 "체험판 종료"를 입력합니다.
+. *끝*을 선택하세요.
 
 
-[[after-the-trial-ends-subscribe-through-one-of-the-marketplaces]]
-== 체험 기간이 종료된 후 마켓플레이스 중 하나를 통해 구독하세요.
+====
 
-무료 평가판이 종료된 후에는 NetApp 에서 라이선스를 구매하거나 AWS Marketplace 또는 Microsoft Azure Marketplace를 통해 구독할 수 있습니다. 이 절차는 마켓플레이스 중 하나에서 직접 구독하는 방법에 대한 간략한 개요를 제공합니다.
+
+[[purchase-a-license]]
+== 라이선스 구매
+
+무료 평가 기간이 종료되면 NetApp에서 라이센스를 구매하거나 마켓플레이스를 통해 구독할 수 있습니다.
+
+NetApp Console 로컬에서 재해 복구를 사용하려면 BYOL 라이선스를 사용해야 합니다. NetApp Console의 경우 PAYGO 또는 BYOL 라이선스를 사용할 수 있습니다.
+
+
+
+[[purchase-a-byol-license-through-netapp]]
+=== NetApp을 통해 BYOL 라이센스를 구매하십시오.
+
+BYOL 라이센스를 사용하면 NetApp 영업 담당자를 통해 라이센스를 구매합니다. NetApp License File(NLF)이 제공되며, 이를 NetApp Console에 추가합니다. A
+
+NetApp Console 또는 NetApp Console 로컬 배포를 사용하여 BYOL 라이선스를 관리할 수 있습니다. 콘솔에서 새 라이선스를 추가하고, 기존 라이선스를 업데이트하고, 라이선스 상태를 확인할 수 있습니다.
+
+https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["라이선스 추가 방법에 대해 알아보세요"^].
+
+
+
+[[purchase-a-marketplace-license]]
+=== 마켓플레이스 라이선스를 구매하세요
+
+일반적으로 연간 단위로 하이퍼스케일러 마켓플레이스를 통해 PAYGO 라이센스를 구매할 수 있습니다.
 
 .단계
 . 재해 복구 화면에서 무료 평가판 기간이 만료된다는 메시지가 표시됩니다. 해당 메시지에서 *구독 또는 라이선스 구매*를 선택합니다.
@@ -99,55 +160,22 @@ NetApp Console 구독 페이지에서 구독 세부 정보를 볼 수 있습니�
 
 
 
-[[after-the-trial-ends-purchase-a-byol-license-through-netapp]]
-== 평가판이 종료된 후 NetApp 통해 BYOL 라이선스를 구매하세요.
+[[update-your-license]]
+== 라이선스를 업데이트하십시오
 
-평가판이 종료된 후에는 NetApp 영업 담당자를 통해 라이선스를 구매할 수 있습니다.
-
-자체 라이선스를 가져오는 경우(BYOL) 설정에는 라이선스 구매, NetApp 라이선스 파일(NLF) 가져오기, NetApp Console 에 라이선스 추가가 포함됩니다.
-
-
-
-[[add-the-license-to-the-netapp-console]]
-=== NetApp Console에 라이선스를 추가합니다
-
-NetApp 영업 담당자로부터 재해 복구 라이선스를 구매하신 후에는 콘솔에서 라이선스를 관리할 수 있습니다.
-
-https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["NetApp Console 사용하여 라이선스를 추가하는 방법에 대해 알아보세요."^].
-
-
-
-[[update-your-license-when-it-expires]]
-== 라이센스가 만료되면 업데이트하세요
-
-라이선스 기간 만료일이 가까워지거나 라이선스 용량 한도에 도달하면 재해 복구 UI에서 알림을 받게 됩니다. 서비스 이용에 중단이 발생하지 않도록 만료 전에 재해 복구 라이선스를 갱신할 수 있습니다.
+재해 복구에 대한 액세스를 유지하고 재해 복구 계획을 활성 상태로 유지하려면 라이센스를 최신 상태로 유지하십시오. 라이센스 만료일이 임박했거나 라이센스 용량이 한도에 도달하면 재해 복구 UI에서 알림을 받게 됩니다. 서비스가 중단되지 않도록 만료되기 전에 재해 복구 라이센스를 업데이트하십시오.
 
 
 TIP: 이 메시지는 NetApp Console 과 다음에도 나타납니다. https://docs.netapp.com/us-en/console-setup-admin/task-monitor-cm-operations.html#monitoring-operations-status-using-the-notification-center["알림"] .
 
-https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["NetApp Console 사용하여 라이선스 업데이트에 대해 알아보세요"^].
+자세한 내용은 link:https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["NetApp Console에서 라이선스를 업데이트합니다"^]을(를) 참조하십시오.
 
 
 
-[[end-the-free-trial]]
-== 무료 체험 종료
+[[more-information]]
+== 더 많은 정보
 
-언제든지 무료 체험을 중단할 수 있으며, 체험 기간이 만료될 때까지 기다릴 수도 있습니다.
-
-.단계
-. 재해 복구에서 *무료 체험 - 세부 정보 보기*를 선택합니다.
-. 드롭다운 세부정보에서 *무료 체험 종료*를 선택하세요.
-+
-image:draas-trial-end3.png["무료 체험 종료 페이지"]
-
-. 모든 데이터를 삭제하려면 *무료 체험 종료 후 즉시 데이터 삭제*를 선택하세요.
-+
-이렇게 하면 모든 스케줄, 복제 계획, 리소스 그룹, vCenters, Kubernetes 클러스터 및 사이트가 삭제됩니다. 감사 데이터, 작업 로그 및 작업 기록은 제품 지원 종료 시까지 보존됩니다.
-
-+
-
-NOTE: 무료 체험 기간을 종료하고 데이터 삭제를 요청하지 않았으며 라이선스 또는 구독을 구매하지 않은 경우, Disaster Recovery는 무료 체험 기간 종료 후 60일이 지나면 모든 데이터를 삭제합니다.
-
-. 텍스트 상자에 "체험판 종료"를 입력합니다.
-. *끝*을 선택하세요.
+* link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licenses-subscriptions.html["라이선스 및 구독에 대해 알아보기"^]
+* link:https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["AWS 마켓플레이스의 NetApp Intelligent Services"^]
+* link:https://marketplace.microsoft.com/en-us/product/netapp.netapp-bluexp["Azure 마켓플레이스의 NetApp Intelligent Services"^]
 

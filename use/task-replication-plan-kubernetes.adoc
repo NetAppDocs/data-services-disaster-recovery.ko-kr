@@ -110,7 +110,8 @@ TIP: 스토리지 클래스를 보려면 네임스페이스에서 CLI 명령 `ku
 
 . 보호 데이터가 저장될 AppVault를 생성하려면 *AppVault 추가*를 선택합니다. 설정 페이지에서도 link:task-appvault.html["AppVaults 관리"] 할 수 있습니다.
 +
-.. *이름*을 입력하고 AppVault를 연결할 *콘솔 에이전트*를 선택하십시오.
+.. AppVault의 *이름*을 입력하십시오.
+.. NetApp Console 배포의 경우 AppVault를 연결할 *콘솔 에이전트*를 선택하십시오.
 .. AppVault를 호스팅할 클라우드 *Provider*를 선택합니다.
 .. 공급자 선택을 기반으로 Disaster Recovery는 기존에 구성된 클라우드 구독을 채웁니다.
 +

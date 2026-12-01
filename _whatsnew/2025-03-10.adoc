@@ -24,4 +24,4 @@ NetApp Console 에서 일반 프록시 설정에 대한 자세한 내용은 다�
 
 언제든지 무료 체험을 중단할 수 있으며, 체험 기간이 만료될 때까지 기다릴 수도 있습니다.
 
-보다 https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["무료 체험 종료"] .
+ https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["무료 체험 종료"]을(를) 참조하십시오.

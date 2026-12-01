@@ -36,14 +36,15 @@ NetApp Disaster Recovery는 NetApp Console을 통해 액세스할 수 있는 클
 * Amazon FSx for NetApp ONTAP 사용한 AWS의 VMware Cloud(VMC)
 
 
+NetApp Console의 경우, 재해 복구는 온프레미스 및 클라우드 구성을 지원합니다. NetApp Console 로컬의 경우, 재해 복구는 온프레미스 간 구성만 지원합니다.
+
 .재해 복구에서 지원하는 데이터 저장소 유형은 무엇입니까?
 VMware 워크로드의 경우 NetApp Disaster Recovery는 다음과 같은 데이터 저장소 유형을 지원합니다.
 
 * ONTAP 클러스터에 있는 ONTAP FlexVol 볼륨에서 호스팅되는 NFS 데이터 저장소
 * iSCSI 또는 FC 프로토콜을 사용하는 VMware vSphere 가상 머신 파일 시스템(VMFS) 데이터 저장소
+* Kubernetes 워크로드의 경우 Disaster Recovery는 ONTAP 스토리지의 NetApp Trident를 통해 프로비저닝된 영구 볼륨을 보호합니다.
 
-
-Kubernetes 워크로드의 경우 Disaster Recovery는 ONTAP 스토리지의 NetApp Trident를 통해 프로비저닝된 영구 볼륨을 보호합니다.
 
 
 
@@ -51,12 +52,13 @@ Kubernetes 워크로드의 경우 Disaster Recovery는 ONTAP 스토리지의 Net
 == 라이선스 및 비용
 
 .재해 복구에 사용할 수 있는 라이선스 옵션은 무엇입니까?
-재해 복구 서비스는 다음과 같은 라이선스 옵션을 제공합니다.
+재해 복구는 두 가지 라이선스 옵션을 지원합니다:
 
-* 30일 무료 체험 (체험 기간 동안 용량 제한 없음)
-* Amazon Web Services(AWS) Marketplace, Azure Marketplace 또는 Google Cloud Marketplace의 종량제(PAYGO) 구독
-* BYOL(Bring Your Own License)은 NetApp 영업 담당자로부터 받은 NetApp 라이선스 파일(NLF)을 NetApp Console에서 라이선스 일련 번호를 사용하여 활성화하는 NetApp 라이선스 파일(NLF)입니다.
+* 하이퍼스케일러 마켓플레이스에서 제공하는 종량제(PAYGO) 구독으로, NetApp Console 배포에서만 사용할 수 있습니다.
+* BYOL(Bring Your Own License)은 NetApp 라이선스 파일(NLF)로서, NetApp 영업 담당자로부터 받아 NetApp Console에서 라이선스 일련 번호를 사용하여 활성화합니다. NetApp Console 로컬 배포에는 BYOL 라이선스가 필요합니다. NetApp Console 배포에도 사용할 수 있습니다.
 
+
+재해 복구는 추가로 30일 무료 평가판을 제공합니다. 평가판 기간 동안에는 용량 제한이 적용되지 않습니다.
 
 재해 복구 비용은 복제 계획이 있는 VM 또는 Kubernetes 리소스가 하나 이상 있는 경우 소스 사이트의 데이터 저장소 사용 용량을 기준으로 산정됩니다.
 
@@ -74,14 +76,16 @@ BYOL(Bring Your Own License)의 경우, 데이터 용량이 허용된 용량을 
 == 지원 환경 및 인프라
 
 .재해 복구는 어떤 인프라 토폴로지를 지원합니까?
-재해 복구는 다음과 같은 토폴로지를 지원합니다.
+NetApp Console 배포의 재해 복구는 다음과 같은 토폴로지를 지원합니다:
 
-* 온프레미스 VMware Plus ONTAP 데이터센터를 VMware Cloud on AWS 또는 Amazon Elastic VMware Service(EVS) 및 Amazon FSx for NetApp ONTAP 기반의 AWS DR 인프라로 복제하는 하이브리드 클라우드 DR
-* 온프레미스 VMware plus ONTAP vCenter를 다른 온프레미스 VMware plus ONTAP vCenter로 복제하는 프라이빗 클라우드 DR
-* VMware Cloud on AWS 또는 EVS 기반의 AWS DR 인프라를 FSx for NetApp ONTAP를 사용하여 다른 AWS 기반 DR 인프라로 복제하는 Cloud DR
-* 온프레미스 VMware Plus ONTAP 데이터센터를 Google Cloud VMware Engine 및 Google Cloud NetApp Volumes 기반의 Google Cloud DR 인프라로 복제하는 하이브리드 클라우드 DR
-* Trident에서 관리하는 ONTAP 스토리지를 사용하여 클러스터 간 Kubernetes-to-Kubernetes 재해 복구
+* 온프레미스 VMware 및 ONTAP 데이터 센터를 VMware Cloud on AWS 또는 Amazon Elastic VMware Service(EVS) 및 Amazon FSx for NetApp ONTAP 기반의 AWS DR 인프라로 복제하는 하이브리드 클라우드 재해 복구
+* 온프레미스 VMware 및 ONTAP vCenter를 다른 온프레미스 VMware 및 ONTAP vCenter로 복제하는 프라이빗 클라우드 재해 복구
+* FSx for NetApp ONTAP을 사용하여 VMware Cloud on AWS 또는 EVS 기반의 AWS 재해 복구 인프라를 다른 AWS 기반 재해 복구 인프라로 복제하는 클라우드 재해 복구
+* 온프레미스 VMware plus ONTAP 데이터센터를 Google Cloud VMware Engine 및 Google Cloud NetApp Volumes 기반의 Google Cloud DR 인프라로 복제하는 하이브리드 클라우드 재해 복구
+* Trident에서 관리하는 ONTAP 스토리지를 사용하는 클러스터 간 Kubernetes-to-Kubernetes 재해
 
+
+NetApp Console 로컬의 경우 재해 복구는 온프레미스에서 온프레미스로의 재해 복구만 지원합니다.
 
 
 
@@ -105,6 +109,9 @@ BYOL(Bring Your Own License)의 경우, 데이터 용량이 허용된 용량을 
 콘솔 에이전트는 NetApp Console이 ONTAP 스토리지 및 VMware vCenter 클러스터 또는 Kubernetes 클러스터와 통신할 수 있도록 하는 소프트웨어 구성 요소입니다. 재해 복구가 제대로 작동하려면 필수적입니다. 에이전트는 사설 네트워크(온프레미스 데이터 센터 또는 클라우드 VPC)에 상주하며 ONTAP 스토리지 인스턴스 및 vCenter 클러스터 또는 Kubernetes 클러스터와 통신합니다.
 
 온프레미스 간 재해 복구를 위해서는 온프레미스 Console 에이전트를 재해 복구 사이트에 설치하십시오. 온프레미스에서 AWS로의 재해 복구를 위해서는 AWS용 Console 에이전트를 AWS VPC에 설치하십시오. 소스 및 타겟 vCenter 클러스터 또는 Kubernetes 클러스터는 동일한 Console 에이전트를 사용해야 합니다. 재해 복구는 표준 모드 에이전트 배포에서만 작동합니다.
+
+
+NOTE: NetApp Console 로컬 배포에는 콘솔 에이전트가 필요하지 않습니다.
 
 .Kubernetes 클러스터를 보호하려면 무엇이 필요합니까?
 각 Kubernetes 클러스터에는 NetApp Trident가 설치되어 있어야 하고, ONTAP 백엔드 및 스토리지 클래스가 구성되어 있어야 하며, 볼륨 스냅샷 CRD 및 컨트롤러가 설치되어 있어야 합니다. 애플리케이션은 Trident 스토리지 클래스를 통해 프로비저닝된 영구 볼륨을 사용해야 합니다. Kubernetes 클러스터를 사이트로 추가하면 Disaster Recovery에서 해당 클러스터에 Trident Protect를 설치하고 등록하는 과정을 안내합니다. 단계별 명령 및 확인 사항은 link:task-kubernetes-requirements.html["재해 복구를 위한 Kubernetes 클러스터 요구 사항"]을 참조하십시오.

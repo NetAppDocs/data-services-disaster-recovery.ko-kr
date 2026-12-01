@@ -19,7 +19,7 @@ NetApp Disaster Recovery를 구성하는 방법을 알아보십시오. 시스템
 콘솔 에이전트를 배포하고 권한을 할당하려면 _Super admin_ 또는 _Organization admin_ 역할이 필요합니다.
 
 [role="quick-margin-list"]
-* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["Console 에이전트 배포"^]
+* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["NetApp Console에서 재해 복구를 수행하려면 Console 에이전트를 배포하십시오."^]
 * link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["Disaster Recovery 사용자 역할을 검토하고 필요한 사용자에게 권한을 할당하십시오."^]
 * link:../get-started/dr-prerequisites.html["시스템이 이러한 요구 사항을 충족하는지 확인하세요."]
 * 업무 유형에 맞는 요구 사항을 충족하는지 확인하십시오.

@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
-keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
+keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor 
 summary: NetApp Disaster Recovery에서 작업을 모니터링하여 작업 기록을 확인하고, 사용자 작업을 감사하고, 잠재적으로 문제가 있거나 시간 초과된 작업을 추적할 수 있습니다. 
 ---
 = NetApp Disaster Recovery 작업 모니터링
@@ -19,7 +19,7 @@ NetApp Disaster Recovery 작업을 모니터링하여 작업 기록, 상태 및 
 [[about-job-monitoring]]
 == 작업 모니터링에 관하여
 
-실패, 취소 또는 시간 초과된 검색, 재동기화, 규정 준수, 보호, 복제 계획 또는 백업 보존 작업을 다시 실행하면 Disaster Recovery는 해당 재실행을 새 작업으로 등록하고 재실행을 시작한 사용자를 기록하므로 각 작업을 수행한 사용자를 확인할 수 있습니다. 페일백, 페일오버 및 마이그레이션 작업의 재실행은 원래 작업 아래에 나열되며 재실행을 시작한 사용자는 표시되지 않습니다.
+실패, 취소 또는 시간 초과된 검색, 재동기화, 규정 준수, 보호, 복제 계획 또는 백업 보존 작업을 다시 실행하면 Disaster Recovery는 해당 재실행을 새 작업으로 등록합니다. 삭제 처리되지 않은 요청의 경우, 해당 작업에는 재실행을 시작한 사용자가 표시되므로 누가 작업을 수행했는지 확인할 수 있습니다. 장애 복구, 장애 조치 및 마이그레이션 작업의 재실행은 원래 작업 아래에 나열되며, 재실행을 시작한 사용자는 표시되지 않습니다.
 
 
 
